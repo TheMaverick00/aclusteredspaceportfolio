@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Clustered Space — Architecture & Design</title>
+  <meta name="description" content="Portfolio of A Clustered Space — an architect and designer working across architecture, installation, object design, and painting." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header id="site-header">
+    <a href="#work" class="logo" id="nav-logo">A CLUSTERED SPACE</a>
+    <nav id="site-nav">
+      <a href="#work" class="nav-link" id="nav-work">Work</a>
+      <a href="#about" class="nav-link" id="nav-about">About</a>
+      <a href="#contact" class="nav-link" id="nav-contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT AREA -->
+  <main id="app">
+
+    <!-- VIEW: WORK GRID -->
+    <section id="view-work" class="view active">
+      <div id="work-grid" class="masonry-grid">
+        <!-- injected by JS -->
+      </div>
+    </section>
+
+    <!-- VIEW: PROJECT DETAIL -->
+    <section id="view-project" class="view">
+      <div class="project-detail-inner">
+        <button class="back-btn" id="back-btn" aria-label="Back to work">
+          <span class="back-arrow">←</span> Work
+        </button>
+        <div id="project-header">
+          <h1 id="project-title"></h1>
+          <p id="project-meta" class="project-meta"></p>
+        </div>
+        <div id="project-caption" class="project-caption"></div>
+        <div id="project-images" class="project-images-grid">
+          <!-- injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW: ABOUT -->
+    <section id="view-about" class="view">
+      <div class="about-inner">
+        <div class="about-portrait">
+          <img src="web/profile.jpg" alt="Paul Adejo" class="portrait-img" />
+        </div>
+        <div class="about-text">
+          <h1>Paul Adejo</h1>
+          <p class="about-title">Architect &amp; Designer</p>
+          <p class="about-bio">
+            Paul Adejo is a multidisciplinary artist studying his Architecture Part 2 at the Royal College of Art.
+            He is of Igala heritage, from West Africa, Nigeria.
+          </p>
+          <p class="about-bio">
+            His focus and practice is Architecture and its ability to express the communal philosophy of a people.
+            He uses painting to reappropriate urban contexts; the repetitive and 'naturally occurring' process of
+            layering that takes place on walls where graffiti has been censored.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW: CONTACT -->
+    <section id="view-contact" class="view">
+      <div class="contact-inner">
+        <h1>Contact</h1>
+        <div class="contact-links">
+          <a href="mailto:pauladejo22@gmail.com" class="contact-link" id="contact-email">
+            pauladejo22@gmail.com
+          </a>
+          <a href="https://www.instagram.com/aclusteredspace/" class="contact-link" id="contact-ig" target="_blank" rel="noopener">
+            @aclusteredspace
+          </a>
+        </div>
+        <p class="contact-note">
+          Available for commissions, collaborations, and conversations.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="site-footer">
+    <p>© 2026 A Clustered Space. All rights reserved.</p>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close">✕</button>
+    <button class="lightbox-prev" id="lightbox-prev" aria-label="Previous">&#8249;</button>
+    <button class="lightbox-next" id="lightbox-next" aria-label="Next">&#8250;</button>
+    <div class="lightbox-img-wrap">
+      <img id="lightbox-img" src="" alt="" />
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
